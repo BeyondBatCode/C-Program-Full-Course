@@ -1,0 +1,10 @@
+{
+    "terminal.integrated.suggest.inlineSuggestion": "alwaysOnTop",
+    "js/ts.suggest.includeAutomaticOptionalChainCompletions": false,
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.ignoreSelection": true,
+    "code-runner.executorMap": {
+        "c": "gcc $fileName -o $fileNameWithoutExt.exe ; if ($?) { .\\$fileNameWithoutExt.exe }"
+    }
+}

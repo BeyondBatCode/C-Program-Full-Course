@@ -1,0 +1,10 @@
+[
+    {
+        "key": "numpad_add",
+        "command": "code-runner.run"
+    },
+    {
+        "key": "ctrl+shift+r",
+        "command": "code-runner.run"
+    }
+]
