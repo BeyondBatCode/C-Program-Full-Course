@@ -96,7 +96,7 @@ int main(void)
     // else
     //     printf("Its A  Consonant");
 
-    // int a;
+    // int a; 
     // scanf("%d", &a);
     // if (a % 5 == 0 && a % 11 == 0)
     // {
@@ -246,25 +246,27 @@ int main(void)
     // }else
     // printf("Its Not an Armstrong Number");
 
-    int num, i, isPrime = 1;
-    printf("Enter A Number:");
-    scanf("%d", &num);
-    if (num <= 1)
-        isPrime = 0;
+    // int num, i, isPrime = 1;
+    // printf("Enter A Number:");
+    // scanf("%d", &num);
+    // if (num <= 1)
+    //     isPrime = 0;
 
-    for (i = 2; i < num; i++)
-    {
-        if (num % i == 0)
-        {
-            isPrime = 0;
-            printf("%d",isPrime);
+    // for (i = 2; i < num; i++)
+    // {
+    //     if (num % i == 0)
+    //     {
+    //         isPrime = 0;
+    //         printf("%d",isPrime);
             
-        }
-    }
-    if (isPrime)
-    {
-       printf("Its A Prime Number");
-    }else
-    printf("Its Not A Prime Number");
+    //     }
+    // }
+    // if (isPrime)
+    // {
+    //    printf("Its A Prime Number");
+    // }else
+    // printf("Its Not A Prime Number");
+
+
     
 }
